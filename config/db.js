@@ -1,0 +1,13 @@
+const mongoose = require('mongoose');
+
+const connectDB = async () =>{
+    try {
+        const conn = await mongoose.connect(process.env.MONGO_URL_ATLAS)
+        console.log(`Connected to mongodb ${mongoose.connection.host}`)
+        
+    } catch (error) {
+        console.log(`Mongodb Error ${error}`)
+    }
+}
+
+module.exports = connectDB;
