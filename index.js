@@ -13,9 +13,9 @@ app.use(cors());
 app.use(morgan('dev'));
 
 
-// app.get('/test', (req,res) =>{
-//     res.status(200).send(`testing request re again cofhjdkls;'ars d0tenv`);
-// })
+app.get('/test', (req,res) =>{
+    res.status(200).send(`testing from server`);
+})
 
 app.use('/api/v1/test1', require('./routes/testRouter'))
 
